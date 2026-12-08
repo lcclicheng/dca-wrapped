@@ -9,7 +9,7 @@ DCA Wrapped
 - Builder: Ernest Li
 - X handle: [@rillvela](https://x.com/rillvela)
 - GitHub repo: https://github.com/lcclicheng/dca-wrapped
-- Live demo: the committed report cards in `examples/` (open the HTML files in any browser — they are fully self-contained) + demo video: [VIDEO LINK — added after recording]
+- Live demo: the committed report cards in `examples/` (open the HTML files in any browser — they are fully self-contained) + demo video: https://www.youtube.com/watch?v=NJJ2NvedR_c
 
 ## One-line description
 Spotify Wrapped for dollar-cost averaging: pick a coin, an amount and a weekly or monthly habit, and get a beautiful, shareable report card showing what steady buying would actually have done — real CoinGecko prices, the lump-sum comparison side by side, and the honest result even when it's a loss.

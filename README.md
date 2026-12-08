@@ -19,7 +19,7 @@ Position Planner (Trading track) and the Launchpad Survival Study
 (Analytics track) are professional research tools for analysts; this one
 is a consumer toy for normal people with a savings habit.
 
-**Demo video:** [VIDEO LINK — added after recording]
+**Demo video:** https://www.youtube.com/watch?v=NJJ2NvedR_c
 
 ## The two live examples (Analyst key, 8 Dec 2026)
 
